@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlgostruKT</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" async></script>
+</head>
+<body class="appBody">
+    <header class="appHeader">
+        <div class="headerContainer">
+            <h1 class="mainTitle">AlgostruKT by AKinThreads</h1>
+        </div>
+    </header>
+
+    <main class="mainContentArea">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebarNav">
+            <h2 class="sidebarTitle">Topics</h2>
+            <div id="navigationMenu">
+                <!-- Data Structures -->
+                <h3 class="sidebarSubtitle">Data Structures</h3>
+                <ul class="navList">
+                    <li><button class="navItem navButton" data-id="array">Array</button></li>
+                    <li><button class="navItem navButton" data-id="linked_list">Linked List</button></li>
+                    <li><button class="navItem navButton" data-id="stack">Stack</button></li>
+                    <li><button class="navItem navButton" data-id="queue">Queue</button></li>
+                    <li><button class="navItem navButton" data-id="hash_table">Hash Table</button></li>
+                    <li><button class="navItem navButton" data-id="tree">Tree</button></li>
+                    <li><button class="navItem navButton" data-id="graph">Graph</button></li>
+                </ul>
+
+                <!-- Algorithms -->
+                <h3 class="sidebarSubtitle">Algorithms</h3>
+                <ul class="navList">
+                    <li><button class="navItem navButton" data-id="bubble_sort">Bubble Sort</button></li>
+                    <li><button class="navItem navButton" data-id="merge_sort">Merge Sort</button></li>
+                    <li><button class="navItem navButton" data-id="heap_sort">Heap Sort</button></li>
+                    <li><button class="navItem navButton" data-id="quick_sort">Quick Sort</button></li>
+                    <li><button class="navItem navButton" data-id="bucket_sort">Bucket Sort</button></li>
+                    <li><button class="navItem navButton" data-id="binary_search">Binary Search</button></li>
+                    <li><button class="navItem navButton" data-id="dfs">DFS</button></li>
+                    <li><button class="navItem navButton" data-id="bfs">BFS</button></li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <section id="contentDisplay" class="contentDisplayArea">
+            <h2 id="contentTitle" class="contentMainTitle"></h2>
+            <div id="contentDescription" class="contentDescriptionText"></div>
+            <h3 class="codeSectionHeading">Python Code:</h3>
+            <pre><code id="contentCode"></code></pre>
+        </section>
+    </main>
+
+    <script>
+        
+    </script>
+</body>
+</html>
